@@ -1,0 +1,11 @@
+# Editor / OS junk
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Local validation artifacts
+node_modules/
+.venv/

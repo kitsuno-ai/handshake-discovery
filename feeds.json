@@ -1,0 +1,14 @@
+{
+  "schema_version": "1",
+  "updated_at": "2026-05-19T09:30:00Z",
+  "description": "Public registry of Kitsuno Handshake v0.2 operators. One list among many possible lists. The protocol's only authoritative surface is the well-known URL on each operator's own domain — this file is a convenience pointer.",
+  "feeds": [
+    {
+      "operator_name": "Kitsuno",
+      "operator_domain": "kitsuno.ai",
+      "well_known_url": "https://kitsuno.ai/.well-known/handshake-v0.2.json",
+      "protocol_version": "v0.2",
+      "added_at": "2026-05-19"
+    }
+  ]
+}
